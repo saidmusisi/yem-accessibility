@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.5",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v1.5/YEMAccessibilityPro-v1.5.nvda-addon",
-  "changelog": "- Pemeriksaan pembaruan otomatis: saat YEM dibuka pertama kali dalam satu sesi NVDA, add-on memberi tahu jika ada versi lebih baru. Tekan NVDA+Alt+U untuk detail dan tautan unduhan.\n- Audition sampel suara dan tuts drum jauh lebih cepat (sekitar 2 detik menjadi sekitar setengah detik), tanpa efek ganda saat ditekan berulang.\n- Pintasan katalog (NVDA+Alt+K) dan navigator OCR (NVDA+Alt+O) dipastikan tetap aktif.\n- Lisensi yang sudah aktif tetap berlaku penuh dan permanen."
+  "latest_version": "2.0",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.0/YEMAccessibilityPro-v2.0.nvda-addon",
+  "changelog": "- BARU: Navigator parameter Voice Editor (NVDA+Alt+E). Satu daftar berisi semua parameter voice beserta nilainya, bisa dicari dan disaring per bagian: Umum, Penetapan wave, Karakter suara, LFO, Filter, dan Efek. Enter melompat langsung ke kontrolnya. Read-only, tidak pernah mengubah data paket.\\n- BARU: Pintasan aksi item (NVDA+Alt+X). Satu menu berisi menu konteks, ubah nama, salin, potong, tempel, dan hapus, tanpa merebut tombol Tab, Enter, F2, atau Ctrl+C milik YEM.\\n- BARU: Panel pengaturan YEM Accessibility Pro di Preferensi NVDA: pemeriksaan pembaruan otomatis, pengumuman parameter, dan durasi tahan audition bisa diatur.\\n- PERBAIKAN: Modul pembaca parameter, aksi item, dan pengaturan kini lolos uji di dalam NVDA 2026.2 yang sebenarnya, bukan hanya di unit test.\\n- Seluruh 365 unit test lulus. Lisensi yang sudah aktif tetap berlaku penuh dan permanen."
 }
