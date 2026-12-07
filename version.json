@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.2",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.2/YEMAccessibilityPro-v2.9.2.nvda-addon",
-  "changelog": "- Program Change: setelah memindahkan program, NVDA menyebutkan nomor asal dan tujuan beserta nama hasil pembacaan, misalnya dari 001 ke 015. Daftar langsung diperbarui.\n- Rentang nada Voice Editor: impor wave kedua atau lebih pada elemen yang sama tidak lagi memblokir dialog Wave Assign. Bila blok wave lebih dari satu, add-on memakai blok yang sedang tersorot.\n- Pesan kegagalan dialog velocity kini menyebutkan jumlah blok wave bila bloknya lebih dari satu, bukan pesan umum."
+  "latest_version": "2.9.3",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.3/YEMAccessibilityPro-v2.9.3.nvda-addon",
+  "changelog": "- Dialog Wave Assign untuk rentang nada: waktu tunggu dialog diperpanjang dari 1 detik menjadi 3 detik, dan YEM dipastikan berada di depan sebelum klik kanan dikirim. Ini mengurangi kegagalan yang muncul kadang bisa kadang tidak.\n- Pesan kegagalan kini menyebutkan alasan sebenarnya, misalnya dialog tidak muncul dalam 3 detik, atau ada lebih dari satu dialog Wave Assign terbuka. Sebelumnya hanya berbunyi kalimat umum tanpa sebab.\n- Tetap berlaku perbaikan v2.9.2: pemindahan program menyebutkan nomor asal dan tujuan, serta impor wave kedua tidak lagi memblokir dialog rentang nada."
 }
