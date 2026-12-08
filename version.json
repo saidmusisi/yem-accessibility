@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.19",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.19/YEMAccessibilityPro-v2.9.19.nvda-addon",
-  "changelog": "- Ada peringatan suara sebelum pemasangan: NVDA menyebut ukuran berkas yang selesai diunduh lalu \"Memasang pembaruan sekarang\". Sebelumnya berkas kecil selesai dalam satu tarikan sehingga terasa langsung terpasang tanpa pemberitahuan.\n- Sebelum NVDA dimulai ulang, NVDA menyebut \"NVDA akan dimulai ulang dalam tiga detik\", jadi jelas apa yang akan terjadi.\n- Tetap berlaku perbaikan v2.9.18, termasuk pembersihan sisa antrean add-on."
+  "latest_version": "2.9.20",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.20/YEMAccessibilityPro-v2.9.20.nvda-addon",
+  "changelog": "- Ada konfirmasi sebelum memasang: setelah unduhan selesai, NVDA menanyakan \"Pembaruan X (126 kilobyte) sudah terunduh. Pasang sekarang?\" dengan tombol Ya dan Tidak. Kalau memilih Tidak, tidak ada yang dipasang dan NVDA tidak dimulai ulang.\n- Konfirmasi ini bisa dimatikan di menu Pengaturan, YEM Accessibility Pro, pada pilihan \"Minta konfirmasi sebelum memasang pembaruan\". Bawaannya aktif.\n- Tetap berlaku perbaikan v2.9.19: pengumuman ukuran berkas dan hitung mundur tiga detik sebelum NVDA dimulai ulang."
 }
