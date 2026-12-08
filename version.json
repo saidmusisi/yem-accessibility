@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.3",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.3/YEMAccessibilityPro-v2.9.3.nvda-addon",
-  "changelog": "- Dialog Wave Assign untuk rentang nada: waktu tunggu dialog diperpanjang dari 1 detik menjadi 3 detik, dan YEM dipastikan berada di depan sebelum klik kanan dikirim. Ini mengurangi kegagalan yang muncul kadang bisa kadang tidak.\n- Pesan kegagalan kini menyebutkan alasan sebenarnya, misalnya dialog tidak muncul dalam 3 detik, atau ada lebih dari satu dialog Wave Assign terbuka. Sebelumnya hanya berbunyi kalimat umum tanpa sebab.\n- Tetap berlaku perbaikan v2.9.2: pemindahan program menyebutkan nomor asal dan tujuan, serta impor wave kedua tidak lagi memblokir dialog rentang nada."
+  "latest_version": "2.9.4",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.4/YEMAccessibilityPro-v2.9.4.nvda-addon",
+  "changelog": "- Tombol unduh sekarang benar-benar mengunduh berkas pembaruan langsung dari dalam add-on, menampilkan persentase, lalu membuka pemasang add-on.\n- Kalau unduhan gagal, alasannya dibacakan: server menolak, isi unduhan bukan berkas add-on, atau berkas tidak utuh. Sebelumnya tombol hanya menutup dialog tanpa suara.\n- Tautan unduhan kini ditampilkan di dialog, dengan tombol Salin Tautan dan Buka Tautan di Browser sebagai cadangan.\n- Kalau server hanya memberi nomor versi, tautan unduhan dibentuk otomatis sehingga tombol tidak pernah kosong.\n- Tetap berlaku perbaikan v2.9.3."
 }
