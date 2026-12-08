@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.7",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.7/YEMAccessibilityPro-v2.9.7.nvda-addon",
-  "changelog": "- Pemasangan pembaruan tidak lagi bergantung pada pemasang Windows. Add-on membongkar sendiri berkas pembaruan ke folder add-on NVDA, mencadangkan versi lama, lalu memulai ulang NVDA.\n- Ini memperbaiki kasus pemasang Windows yang menutup diri tanpa memasang apa pun, sehingga berkas terunduh tetapi versi tidak berubah.\n- Kalau pemasangan sendiri gagal, add-on mencoba pemasang Windows, lalu memberi tahu lokasi berkasnya.\n- Tetap berlaku perbaikan v2.9.5 dan v2.9.6."
+  "latest_version": "2.9.8",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.8/YEMAccessibilityPro-v2.9.8.nvda-addon",
+  "changelog": "- Add-on memasang pembaruan sendiri: berkas dibongkar ke folder add-on NVDA, versi lama dicadangkan, lalu NVDA dimulai ulang otomatis. Tidak lagi bergantung pada pemasang Windows yang bisa menutup diri tanpa memasang apa pun.\n- Pemeriksaan pembaruan tidak lagi bergantung pada satu server. Versi tertinggi diambil dari jsDelivr, GitHub API, dan version.json, sehingga batas kuota GitHub atau berkas lama tidak lagi membuat pembaruan tidak terdeteksi.\n- Tautan unduhan selalu bisa dibentuk dari nomor versi, jadi tombol unduh tidak pernah kosong.\n- Tetap berlaku perbaikan v2.9.5 sampai v2.9.7."
 }
