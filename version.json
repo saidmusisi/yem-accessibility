@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.18",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.18/YEMAccessibilityPro-v2.9.18.nvda-addon",
-  "changelog": "- Sisa folder antrean (yemAccessibility.pendingInstall) dibersihkan otomatis saat add-on dimuat. Ini mencegah pesan Some operations on add-ons failed muncul lagi bagi yang pernah memakai versi 2.9.15 atau 2.9.16.\n- Rilis ini dipakai menguji rantai pembaruan penuh dari v2.9.17.\n- Tetap berlaku perbaikan v2.9.17."
+  "latest_version": "2.9.19",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.19/YEMAccessibilityPro-v2.9.19.nvda-addon",
+  "changelog": "- Ada peringatan suara sebelum pemasangan: NVDA menyebut ukuran berkas yang selesai diunduh lalu \"Memasang pembaruan sekarang\". Sebelumnya berkas kecil selesai dalam satu tarikan sehingga terasa langsung terpasang tanpa pemberitahuan.\n- Sebelum NVDA dimulai ulang, NVDA menyebut \"NVDA akan dimulai ulang dalam tiga detik\", jadi jelas apa yang akan terjadi.\n- Tetap berlaku perbaikan v2.9.18, termasuk pembersihan sisa antrean add-on."
 }
