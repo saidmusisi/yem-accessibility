@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.21",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.21/YEMAccessibilityPro-v2.9.21.nvda-addon",
-  "changelog": "- Pada dialog konfirmasi pembaruan, tombol bawaan sekarang Tidak. Menekan Enter begitu dialog muncul tidak akan memasang apa pun; pemasangan hanya terjadi kalau Ya dipilih dengan sengaja.\n- Teks konfirmasi menyebut versi dan ukuran berkas yang akan dipasang.\n- Konfirmasi masih bisa dimatikan di menu Pengaturan, YEM Accessibility Pro.\n- Tetap berlaku perbaikan v2.9.20."
+  "latest_version": "2.9.22",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.22/YEMAccessibilityPro-v2.9.22.nvda-addon",
+  "changelog": "- Panduan di dalam add-on diperbarui: bagian pembaruan kini menjelaskan alur 2.9.22, yaitu unduh otomatis, konfirmasi Ya atau Tidak dengan tombol bawaan Tidak, lalu NVDA dimulai ulang sendiri.\n- Ditambahkan catatan pembaruan versi 2.9.22 di halaman bantuan add-on.\n- Panduan singkat dan lengkap untuk pembeli juga diperbarui.\n- Tidak ada perubahan pada cara kerja fitur; rilis ini hanya memperbaiki dokumentasi."
 }
