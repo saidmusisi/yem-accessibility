@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.12",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.12/YEMAccessibilityPro-v2.9.12.nvda-addon",
-  "changelog": "- Dialog pembaruan langsung menampilkan versi terpasang dan versi yang tersedia.\n- Pemeriksaan versi membandingkan semua sumber dan memakai parameter anti-cache, jadi CDN lama tidak lagi menyembunyikan pembaruan.\n- Pemasangan memakai API NVDA lebih dulu, lalu pemasangan sendiri, lalu pemasang Windows, dengan catatan kegagalan di log.\n- Rilis ini dipakai untuk menguji pembaruan otomatis dari v2.9.11."
+  "latest_version": "2.9.13",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.13/YEMAccessibilityPro-v2.9.13.nvda-addon",
+  "changelog": "- Sumber pemeriksaan versi ditambah feed rilis GitHub (atom), yang tidak memakai kuota API dan tidak melewati cache berkas. Versi baru langsung terlihat tanpa menunggu CDN.\n- Semua sumber dibandingkan dan versi tertinggi yang dipakai, termasuk version.json dengan parameter anti-cache.\n- Pemasangan memakai API NVDA lebih dulu, lalu pemasangan sendiri, lalu pemasang Windows, dengan catatan kegagalan di log.\n- Tetap berlaku perbaikan v2.9.10 sampai v2.9.12."
 }
