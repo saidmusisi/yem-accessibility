@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.11",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.11/YEMAccessibilityPro-v2.9.11.nvda-addon",
-  "changelog": "- Pemeriksaan versi kini membandingkan semua sumber, bukan memakai yang pertama menjawab. Berkas version.json juga diminta dengan parameter anti-cache, sehingga CDN yang masih menyimpan versi lama tidak lagi menyembunyikan pembaruan.\n- Terbukti pada kondisi nyata: GitHub API kena batas kuota dan jsDelivr masih menyajikan 2.9.7, tetapi pemeriksaan tetap menemukan 2.9.10.\n- Pemasangan memakai API NVDA lebih dulu, lalu pemasangan sendiri, lalu pemasang Windows, dengan catatan kegagalan di log.\n- Tetap berlaku perbaikan v2.9.9 dan v2.9.10."
+  "latest_version": "2.9.12",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.12/YEMAccessibilityPro-v2.9.12.nvda-addon",
+  "changelog": "- Dialog pembaruan langsung menampilkan versi terpasang dan versi yang tersedia.\n- Pemeriksaan versi membandingkan semua sumber dan memakai parameter anti-cache, jadi CDN lama tidak lagi menyembunyikan pembaruan.\n- Pemasangan memakai API NVDA lebih dulu, lalu pemasangan sendiri, lalu pemasang Windows, dengan catatan kegagalan di log.\n- Rilis ini dipakai untuk menguji pembaruan otomatis dari v2.9.11."
 }
