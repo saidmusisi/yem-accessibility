@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.5",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.5/YEMAccessibilityPro-v2.9.5.nvda-addon",
-  "changelog": "- Tombol unduh benar-benar mengunduh berkas pembaruan di dalam add-on, menampilkan persentase, lalu membuka pemasang add-on.\n- Kalau unduhan gagal, alasannya dibacakan: server menolak, isi bukan berkas add-on, atau berkas tidak utuh. Sebelumnya tombol menutup dialog tanpa suara.\n- Tautan unduhan ditampilkan di dialog, dengan tombol Salin Tautan dan Buka Tautan di Browser sebagai cadangan.\n- Pemeriksaan pembaruan memakai dua sumber: rilis terakhir dan daftar rilis. Versi tertinggi yang dipakai, sehingga pembaruan baru tidak lagi tersembunyi karena cache server.\n- Tetap berlaku perbaikan v2.9.3 dan v2.9.4."
+  "latest_version": "2.9.6",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.6/YEMAccessibilityPro-v2.9.6.nvda-addon",
+  "changelog": "- Dialog pembaruan sekarang otomatis mengunduh lalu membuka pemasang add-on begitu dibuka, tanpa perlu menekan tombol lagi. NVDA mengumumkan bahwa unduhan berjalan.\n- Bisa dibatalkan: tekan Escape atau tutup dialog, unduhan berhenti dan tidak ada yang dipasang.\n- Preferensi baru di menu Pengaturan, YEM Accessibility Pro: unduh dan pasang pembaruan otomatis saat dialog dibuka. Bawaannya aktif.\n- Kalau unduhan gagal, alasannya dibacakan.\n- Tetap berlaku perbaikan v2.9.5."
 }
