@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.15",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.15/YEMAccessibilityPro-v2.9.15.nvda-addon",
-  "changelog": "- Setelah pembaruan diantrekan lewat API NVDA, add-on menyalakan ulang NVDA sendiri supaya antrean penerapan benar-benar dijalankan. Sebelumnya NVDA hanya menaruh berkas di yemAccessibility.pendingInstall lalu diam, sehingga versi tidak berubah.\n- Kalau NVDA tidak bisa dimulai ulang otomatis, muncul petunjuk untuk menekan NVDA+Q lalu membuka NVDA lagi.\n- Tetap berlaku perbaikan v2.9.13 dan v2.9.14."
+  "latest_version": "2.9.16",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.16/YEMAccessibilityPro-v2.9.16.nvda-addon",
+  "changelog": "- Pemasangan pembaruan sekarang menimpa berkas di folder add-on yang sudah ada, tanpa mengganti nama folder. Cara lama ditolak Windows dengan WinError 5 karena folder sedang dipakai NVDA, dan itulah yang membuat pesan \"Some operations on add-ons failed\".\n- Cadangan versi lama dibuat dengan menyalin isi folder, bukan memindahkannya.\n- API NVDA dan pemasang Windows tetap dipakai sebagai cadangan bila cara utama gagal, dan setiap kegagalan dicatat ke log.\n- Antrean gagal yang tertinggal sudah dibersihkan dari komputer ini.\n- Tetap berlaku perbaikan v2.9.15."
 }
