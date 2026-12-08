@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.14",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.14/YEMAccessibilityPro-v2.9.14.nvda-addon",
-  "changelog": "- Status unduhan menampilkan jumlah kilobyte yang sudah masuk, bukan hanya persentase, sehingga jelas unduhan bergerak.\n- Rilis ini dipakai menguji pembaruan otomatis dari v2.9.13, termasuk pemasangan lewat API NVDA.\n- Tetap berlaku perbaikan v2.9.13."
+  "latest_version": "2.9.15",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.15/YEMAccessibilityPro-v2.9.15.nvda-addon",
+  "changelog": "- Setelah pembaruan diantrekan lewat API NVDA, add-on menyalakan ulang NVDA sendiri supaya antrean penerapan benar-benar dijalankan. Sebelumnya NVDA hanya menaruh berkas di yemAccessibility.pendingInstall lalu diam, sehingga versi tidak berubah.\n- Kalau NVDA tidak bisa dimulai ulang otomatis, muncul petunjuk untuk menekan NVDA+Q lalu membuka NVDA lagi.\n- Tetap berlaku perbaikan v2.9.13 dan v2.9.14."
 }
