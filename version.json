@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.17",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.17/YEMAccessibilityPro-v2.9.17.nvda-addon",
-  "changelog": "- Jalur antrean API NVDA dibuang. Jalur itu membuat folder pendingInstall yang tidak bisa dipindahkan Windows (WinError 5), lalu memunculkan pesan Some operations on add-ons failed. Sekarang pembaruan hanya menimpa isi folder add-on lalu NVDA dimulai ulang.\n- Pemeriksaan pembaruan tidak bisa lagi diam saja: kalau ada kegagalan, alasannya dibacakan dan dicatat ke log.\n- Antrean pending yang tertinggal dibersihkan pada pemasangan rilis ini.\n- Tetap berlaku perbaikan v2.9.16."
+  "latest_version": "2.9.18",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.18/YEMAccessibilityPro-v2.9.18.nvda-addon",
+  "changelog": "- Sisa folder antrean (yemAccessibility.pendingInstall) dibersihkan otomatis saat add-on dimuat. Ini mencegah pesan Some operations on add-ons failed muncul lagi bagi yang pernah memakai versi 2.9.15 atau 2.9.16.\n- Rilis ini dipakai menguji rantai pembaruan penuh dari v2.9.17.\n- Tetap berlaku perbaikan v2.9.17."
 }
