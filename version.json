@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.22",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.22/YEMAccessibilityPro-v2.9.22.nvda-addon",
-  "changelog": "- Panduan di dalam add-on diperbarui: bagian pembaruan kini menjelaskan alur 2.9.22, yaitu unduh otomatis, konfirmasi Ya atau Tidak dengan tombol bawaan Tidak, lalu NVDA dimulai ulang sendiri.\n- Ditambahkan catatan pembaruan versi 2.9.22 di halaman bantuan add-on.\n- Panduan singkat dan lengkap untuk pembeli juga diperbarui.\n- Tidak ada perubahan pada cara kerja fitur; rilis ini hanya memperbaiki dokumentasi."
+  "latest_version": "2.9.23",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.23/YEMAccessibilityPro-v2.9.23.nvda-addon",
+  "changelog": "- Di dialog Daftar Voice & Kelola Susunan (NVDA+Alt+C), tekan F2 atau tombol Ubah Nama untuk mengganti nama voice langsung dari daftar. Nama baru divalidasi (tidak kosong dan tidak sama dengan voice lain di paket), lalu daftar voice diperbarui dan hasilnya diumumkan.\n- Panduan lengkap dan panduan pengguna diperbarui dengan bagian Ubah Nama Voice (F2)."
 }
