@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.34",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.34/YEMAccessibilityPro-v2.9.34.nvda-addon",
-  "changelog": "- Perbaikan OCR program/LSB: pembesaran 2x kini meniru NearestNeighbor GDI+ (pemetaan piksel (x+1)/2) sehingga hasil programCapture & lsbCapture identik dengan skrip PowerShell (LSB 128 kata, program 243 kata).\n- Perbaikan programDrag: perbandingan geometri target memakai lebar/tinggi UIA yang benar (right-left), sehingga drag berhasil dijalankan.\n- 450 tes lulus; pack diuji utuh setelah uji live."
+  "latest_version": "2.9.35",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.35/YEMAccessibilityPro-v2.9.35.nvda-addon",
+  "changelog": "- Audit lanjutan: lsbDrag (lsb_drag.ps1) kini juga ada di yemnav.exe; switch target hanya klik GlobalNavigation bila daftar target tidak ada; saveFile jatuh ke klik bila InvokePattern gagal.\n- 450 tes lulus."
 }
