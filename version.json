@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.26",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.26/YEMAccessibilityPro-v2.9.26.nvda-addon",
-  "changelog": "- Pindah ke helper Rust yemnav.exe: pilih Common/Element 1-8 (element_select), navigasi seksi Voice Editor (section_nav), dan pilih/audition tuts drum (drum_key_select).\n- Skrip PowerShell lama tetap disertakan sebagai cadangan otomatis bila helper Rust tidak tersedia.\n- Fitur dan tampilan tidak berubah; 450 tes lulus dan diuji langsung dengan YEM."
+  "latest_version": "2.9.27",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.27/YEMAccessibilityPro-v2.9.27.nvda-addon",
+  "changelog": "- Pindah ke helper Rust yemnav.exe: probe/baca dialog Wave Assign (velocity_open) dan pilih lapisan velocity pada peta wave (velocity_point).\n- Skrip PowerShell lama tetap disertakan sebagai cadangan otomatis bila helper Rust tidak tersedia.\n- Fitur dan tampilan tidak berubah; 450 tes lulus."
 }
