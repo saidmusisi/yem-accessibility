@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.31",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.31/YEMAccessibilityPro-v2.9.31.nvda-addon",
-  "changelog": "- Jembatan kontrol (bridge: list/activate/click) kini lewat helper Rust yemnav.exe; skrip PowerShell lama tetap cadangan otomatis.\n- Runtime ID UIA dibaca langsung dari SAFEARRAY (oleaut32) sehingga cocok dengan skrip PowerShell; velocity_open juga memakai perbandingan ini.\n- 450 tes lulus."
+  "latest_version": "2.9.32",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.32/YEMAccessibilityPro-v2.9.32.nvda-addon",
+  "changelog": "- Tangkapan OCR (program_capture, lsb_capture, viewport) kini lewat helper Rust yemnav.exe dengan Windows OCR (WinRT) + PrintWindow GDI; skrip PowerShell lama tetap cadangan otomatis.\n- Hasil viewport Rust identik dengan PowerShell (92 item, 112 kata) dan lebih cepat (1,37 dtk vs 2,98 dtk).\n- 450 tes lulus."
 }
