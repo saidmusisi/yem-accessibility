@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.23",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.23/YEMAccessibilityPro-v2.9.23.nvda-addon",
-  "changelog": "- Di dialog Daftar Voice & Kelola Susunan (NVDA+Alt+C), tekan F2 atau tombol Ubah Nama untuk mengganti nama voice langsung dari daftar. Nama baru divalidasi (tidak kosong dan tidak sama dengan voice lain di paket), lalu daftar voice diperbarui dan hasilnya diumumkan.\n- Panduan lengkap dan panduan pengguna diperbarui dengan bagian Ubah Nama Voice (F2)."
+  "latest_version": "2.9.24",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.24/YEMAccessibilityPro-v2.9.24.nvda-addon",
+  "changelog": "- Mesin dialog Daftar Voice & Kelola Susunan (NVDA+Alt+C) dipindahkan dari skrip PowerShell ke helper Rust (yemnav.exe): daftar voice, pilih, pindah urutan, hapus, ubah nama (F2), dan buka Voice Editor kini jauh lebih cepat.\n- Skrip PowerShell lama tetap disertakan sebagai cadangan otomatis bila helper Rust tidak tersedia.\n- Fitur dan tampilan tidak berubah; semua 450 tes lulus dan diuji langsung dengan YEM."
 }
