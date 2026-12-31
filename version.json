@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.29",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.29/YEMAccessibilityPro-v2.9.29.nvda-addon",
-  "changelog": "- Pindah Program Change (drag tukar program) kini lewat helper Rust yemnav.exe: pemeriksaan proses/waktu mulai, jendela, bank MSB/LSB, target & geometri, fokus, lalu drag 20 langkah; skrip PowerShell lama tetap cadangan otomatis.\n- 450 tes lulus."
+  "latest_version": "2.9.30",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.30/YEMAccessibilityPro-v2.9.30.nvda-addon",
+  "changelog": "- Target instalasi, memori, checklist paket & voice kini lewat helper Rust yemnav.exe: baca status/target/daftar paket, pindah tampilan, centang paket/voice (deteksi hijau via GDI), dan pemicu Save as Pack Install File; skrip PowerShell lama tetap cadangan otomatis.\n- yemnav kini memakai konteks DPI per-monitor v2 seperti skrip PowerShell, memperbaiki ketepatan klik.\n- 450 tes lulus."
 }
