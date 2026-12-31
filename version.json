@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.36",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.36/YEMAccessibilityPro-v2.9.36.nvda-addon",
-  "changelog": "- Hardening klik: sebelum setiap klik mouse (audition, wave add/delete, element, section, drum key, velocity, install target, bridge) kini diverifikasi titik klik benar milik jendela YEM (WindowFromPoint + GetAncestor); klik ditolak bila tertutup jendela lain.\n- Warning kompilasi Rust dibersihkan (0 warning) dan ditambah 6 unit test Rust (parse argumen, intersect, skala 2x GDI+, toleransi rect).\n- 450 tes Python lulus."
+  "latest_version": "2.9.37",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.37/YEMAccessibilityPro-v2.9.37.nvda-addon",
+  "changelog": "- Bersih-bersih: lsb_drag.ps1 yang tidak terpakai dihapus (fungsinya sudah ada di yemnav / penulisan .serial); dokumentasi README diperbarui (daftar modul Rust, argumen, cadangan PowerShell, tes Rust & Python).\n- 6 unit test Rust + 450 tes Python lulus."
 }
