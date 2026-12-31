@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.33",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.33/YEMAccessibilityPro-v2.9.33.nvda-addon",
-  "changelog": "- Seleksi eksperimental (selection.ps1 → selectionPerform/selectionProbe) kini lewat helper Rust yemnav.exe; skrip PowerShell lama tetap jadi cadangan otomatis.\n- Migrasi selesai: seluruh skrip PowerShell yang dipanggil add-on kini punya jalur Rust di yemnav.exe (hanya lsb_drag.ps1 yang tidak dipakai).\n- 450 tes lulus."
+  "latest_version": "2.9.34",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.34/YEMAccessibilityPro-v2.9.34.nvda-addon",
+  "changelog": "- Perbaikan OCR program/LSB: pembesaran 2x kini meniru NearestNeighbor GDI+ (pemetaan piksel (x+1)/2) sehingga hasil programCapture & lsbCapture identik dengan skrip PowerShell (LSB 128 kata, program 243 kata).\n- Perbaikan programDrag: perbandingan geometri target memakai lebar/tinggi UIA yang benar (right-left), sehingga drag berhasil dijalankan.\n- 450 tes lulus; pack diuji utuh setelah uji live."
 }
