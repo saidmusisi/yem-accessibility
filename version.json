@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.9.28",
-  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.28/YEMAccessibilityPro-v2.9.28.nvda-addon",
-  "changelog": "- Resync LSB (Change Bank Select LSB) kini lewat helper Rust yemnav.exe; skrip PowerShell lama tetap jadi cadangan otomatis.\n- 450 tes lulus."
+  "latest_version": "2.9.29",
+  "download_url": "https://github.com/saidmusisi/yem-accessibility/releases/download/v2.9.29/YEMAccessibilityPro-v2.9.29.nvda-addon",
+  "changelog": "- Pindah Program Change (drag tukar program) kini lewat helper Rust yemnav.exe: pemeriksaan proses/waktu mulai, jendela, bank MSB/LSB, target & geometri, fokus, lalu drag 20 langkah; skrip PowerShell lama tetap cadangan otomatis.\n- 450 tes lulus."
 }
